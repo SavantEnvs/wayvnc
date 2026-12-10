@@ -1,0 +1,9 @@
+project: savantenvs/wayvnc
+target: ctl_server
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ctl_server/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_ctl_server
+    libfuzzer: true
+    timeout: 5

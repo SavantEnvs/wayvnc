@@ -1,0 +1,9 @@
+project: savantenvs/wayvnc
+target: option_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/option_parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_option_parser
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/wayvnc
+target: cfg_load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cfg_load/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_cfg_load
+    libfuzzer: true
+    timeout: 5
