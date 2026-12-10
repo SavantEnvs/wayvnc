@@ -1,0 +1,1 @@
+{"code":0,"id":0}{"method":"client-connected","params":{"id":"3","address":"::1","username":"u","connection_count":2}}{"method":"capture-changed","params":{"output-name":"DP-1"}}{"method":"output-added","params":{"name":"X"}}
